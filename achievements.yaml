@@ -1,4 +1,4 @@
-# Site-side settings for tools.export_hugoblox (kanaoka-lab/lab-achievements).
+# Site-side settings for tools.export_hugoblox (hagane-lab/lab-achievements).
 # Everything about *which* records appear and *how they are grouped* lives here;
 # the records themselves are never edited in this repository.
 languages:

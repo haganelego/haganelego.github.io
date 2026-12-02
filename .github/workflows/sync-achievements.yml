@@ -1,13 +1,13 @@
 name: Sync achievements
 
 # Regenerates data/achievements/*.yaml and content/**/publications/<slug>/ from the
-# private kanaoka-lab/lab-achievements repository, commits the result to main and
+# private hagane-lab/lab-achievements repository, commits the result to main and
 # starts the deploy. Nothing else on the site is touched (bio, experience, ... stay
 # hand-maintained).
 #
 # Required secret: ACHIEVEMENTS_READ_TOKEN
-#   Fine-grained PAT, resource owner kanaoka-lab, repository lab-achievements only,
-#   permission "Contents: Read". Expires after at most one year; renew it there.
+#   Fine-grained PAT, resource owner hagane-lab, repository lab-achievements only,
+#   permission "Contents: Read", created with no expiration.
 
 on:
   schedule:
@@ -47,7 +47,7 @@ jobs:
     - name: Checkout achievement source data (read-only)
       uses: actions/checkout@v4
       with:
-        repository: kanaoka-lab/lab-achievements
+        repository: hagane-lab/lab-achievements
         token: ${{ secrets.ACHIEVEMENTS_READ_TOKEN }}
         path: _achievements
 
