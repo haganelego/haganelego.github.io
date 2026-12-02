@@ -50,6 +50,8 @@ jobs:
         repository: hagane-lab/lab-achievements
         token: ${{ secrets.ACHIEVEMENTS_READ_TOKEN }}
         path: _achievements
+        # Later steps run third-party code (pip, pnpm); do not leave the token on disk.
+        persist-credentials: false
 
     - name: Setup Python
       uses: actions/setup-python@v5
