@@ -1,0 +1,9 @@
+@inproceedings{Futami2027Panorama2fro,
+  title     = {{Panorama2front: Making Frozen Forward-Facing Navigation VLAs See 360° through Lightweight Learned Pixel Reallocation}},
+  author    = {Kazuma Futami and Yuga Yano and Daiju Kanaoka and Hakaru Tamukoh},
+  booktitle = {Proceedings of the 7th International Conference on Robotics, Computer Vision and Intelligent Systems（ROBOVIS2027）},
+  year      = {2027},
+  month     = {feb},
+  abstract  = {We propose Panorama2front, a lightweight focus-selection pipeline that enables existing forward-facing navigation vision-language-action (VLA) models to use a 360-degree camera. These models cannot observe targets beside orbehindtherobot,andretrainingthemonpanoramicimagesrequirescostlydata collection and training. A baseline that divides a panorama into evenly spaced directional crops and selects the crop best matching the instruction (compass) alsolosescross-viewspatialrelationshipsbyevaluatingeachcropindependently. Panorama2front instead uses a saliency network to jointly encode the panorama and instruction and estimate a focus direction and its strength. A pixel reallocationlayerusestheseestimatestoproduceaVLA-compatibleimagethatmagnifies relevant regions while retaining the full horizontal context. The VLA processes this image, and its predicted waypoints are rotated back to the robot frame. We train only the saliency network using target directions provided by Isaac Sim, avoiding manual annotation while keeping the VLA unchanged. In simulation, Panorama2front achieves 80\% success, compared with 33\% for forward cropping and 63\% for compass, with similar performance across target directions. Panorama2front can also handle relational instructions, such as “the blue cube next to the green sphere.”},
+  note      = {Accepted}
+}
