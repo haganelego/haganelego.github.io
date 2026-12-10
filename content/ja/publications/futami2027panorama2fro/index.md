@@ -12,7 +12,7 @@ publication_types:
 - paper-conference
 publication: Proceedings of the 7th International Conference on Robotics, Computer Vision and Intelligent
   Systems（ROBOVIS2027） [Accepted]
-publication_short: ROBOVIS2027 [Accepted]
+publication_short: ROBOVIS2027
 abstract: We propose Panorama2front, a lightweight focus-selection pipeline that enables existing forward-facing
   navigation vision-language-action (VLA) models to use a 360-degree camera. These models cannot observe
   targets beside orbehindtherobot,andretrainingthemonpanoramicimagesrequirescostlydata collection and

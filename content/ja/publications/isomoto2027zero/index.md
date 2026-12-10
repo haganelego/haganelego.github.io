@@ -11,7 +11,7 @@ publication_types:
 - paper-conference
 publication: Proceedings of the 7th International Conference on Robotics, Computer Vision and Intelligent
   Systems（ROBOVIS2027） [Accepted]
-publication_short: ROBOVIS2027 [Accepted]
+publication_short: ROBOVIS2027
 abstract: In real-world environments, service robots are required to accurately interpretandexecutenaturallanguagecommandsthatincludecomplexreferential
   expressionsbasedonappearance,location,orbehavior.Toaddressthischallenge, we propose a zero-shot anything
   referring detection framework that leverages overlayed visual mark prompts and vision-language models
