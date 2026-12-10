@@ -46,7 +46,10 @@
           {{- with $entry.number }}({{ . }}){{ end -}}
           {{- with $entry.pages }}, pp. {{ . }}{{ end -}}
         </span>
-      {{ end }}.
+      {{ end }}
+      {{/* Accepted, not yet published (derived by the exporter) */}}
+      {{- if eq $entry.status "accepted" }} <span class="text-gray-600 dark:text-gray-400">[Accepted]</span>{{ end -}}
+      .
     </div>
 
     {{/* Equal contribution footnote */}}
